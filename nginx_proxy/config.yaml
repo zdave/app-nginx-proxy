@@ -28,6 +28,7 @@ options:
   real_ip_from: []
 ports:
   443/tcp: 443
+  4443/tcp: 4443
   443/udp: null
   80/tcp: null
 schema:
